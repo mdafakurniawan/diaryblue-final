@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1976d2">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueDiary</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+<header>
+    
+     <button id="darkMode">
+🌙 Dark Mode
+</button>
+
+    <h1>📖 BlueDiary</h1>
+
+    <h2 id="sapaan"></h2>
+
+    <p>Catat setiap cerita, simpan setiap kenangan.</p>
+
+    <p id="tanggalSekarang"></p>
+
+</header>
+    
+    <section class="dashboard">
+
+    <div class="box">
+        <h3>📚 Total Cerita</h3>
+        <span id="totalCerita">0</span>
+    </div>
+
+</section>
+
+    <main>
+
+        <section class="tulis">
+            <h2>Tulis Cerita</h2>
+
+            <input
+                type="text"
+                id="judul"
+                placeholder="Judul cerita">
+                
+                <div class="kategori-box">
+
+    <p>Pilih Kategori</p>
+
+    <div class="kategori-list">
+
+        <button class="kategori aktif">📚 Kehidupan</button>
+
+        <button class="kategori">🎓 Kuliah</button>
+
+        <button class="kategori">💻 Coding</button>
+
+        <button class="kategori">❤️ Perasaan</button>
+
+        <button class="kategori">👥 Teman</button>
+
+        <button class="kategori">👨‍👩‍👦 Keluarga</button>
+
+        <button class="kategori">🎮 Hobi</button>
+
+        <button class="kategori">🌍 Perjalanan</button>
+
+        <button class="kategori">🎯 Target</button>
+
+        <button class="kategori">💡 Ide</button>
+
+    </div>
+
+</div>
+
+            <textarea
+                id="isi"
+                placeholder="Apa yang terjadi hari ini?"></textarea>
+
+            <button id="simpan">
+                Simpan Cerita
+            </button>
+        </section>
+
+        <section class="daftar">
+            
+            <div class="search-box">
+    <input
+        type="text"
+        id="cari"
+        placeholder="🔍 Cari cerita...">
+</div>
+
+            <h2>Daftar Cerita</h2>
+
+            <div id="listCerita">
+
+                <p class="kosong">
+                    Belum ada cerita.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+    
+    <footer>
+    <p>© 2026 BlueDiary. Dibuat oleh Dapa 💙</p>
+</footer>
+
+ <div id="toast">
+    ✅ Cerita berhasil disimpan!
+</div>
+
+ <script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+
+</body>
+</html>
